@@ -15,7 +15,7 @@ const Moving_Service = () => {
 
 <ServiceCard
       image="/movingService.svg"
-      title="Our Furniture & Home Appliances Services"
+      title="Our Moving Services"
       description={`We make your move simple and stress-free. Our moving service covers all your household items — and if you need more, you can easily add them through the “Explore more items here” option. If something isn’t listed, you can enter custom items too.
 
 We also offer extra services to make your move even smoother, such as:
